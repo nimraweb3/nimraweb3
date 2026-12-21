@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 242" width="1080" height="242" role="img" aria-labelledby="title">
+  <title id="title">Nimra Imran — Web3 and full-stack developer</title>
+  <rect width="1080" height="242" rx="16" fill="#101c26"/>
+  <g transform="translate(873 121) rotate(-24) scale(1.18 .72)" fill="none" stroke="#75e1c5" stroke-width="1.6">
+    <ellipse rx="153" ry="63" transform="rotate(0)"/>
+    <ellipse rx="153" ry="63" transform="rotate(7.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(15)"/>
+    <ellipse rx="153" ry="63" transform="rotate(22.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(30)"/>
+    <ellipse rx="153" ry="63" transform="rotate(37.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(45)"/>
+    <ellipse rx="153" ry="63" transform="rotate(52.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(60)"/>
+    <ellipse rx="153" ry="63" transform="rotate(67.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(75)"/>
+    <ellipse rx="153" ry="63" transform="rotate(82.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(90)"/>
+    <ellipse rx="153" ry="63" transform="rotate(97.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(105)"/>
+    <ellipse rx="153" ry="63" transform="rotate(112.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(120)"/>
+    <ellipse rx="153" ry="63" transform="rotate(127.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(135)"/>
+    <ellipse rx="153" ry="63" transform="rotate(142.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(150)"/>
+    <ellipse rx="153" ry="63" transform="rotate(157.5)"/>
+    <ellipse rx="153" ry="63" transform="rotate(165)"/>
+    <ellipse rx="153" ry="63" transform="rotate(172.5)"/>
+  </g>
+  <g fill="#ffbd83">
+    <circle cx="873" cy="121" r="10"/>
+    <path d="M50 57h55v6H50z"/>
+  </g>
+  <text x="44" y="144" fill="#f6f7f1" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="90" letter-spacing="-4">Nimra Imran</text>
+  <text x="49" y="197" fill="#99ead5" font-family="Consolas, monospace" font-size="31">Web3 &amp; full-stack developer</text>
+</svg>
