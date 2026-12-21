@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/banner.svg" width="100%" alt="Nimra Imran — Full-stack and Web3 developer"></h1>
+<h1 align="center"><img src="assets/banner.svg?v=2" width="100%" alt="Nimra Imran — Full-stack and Web3 developer"></h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nimra-imran-662820391/"><strong>LinkedIn</strong></a> &nbsp; ✦ &nbsp;
