@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="101" viewBox="0 0 960 101" role="img"><title>Merged Crawler PR #3 — CSV export with per-page SEO scores</title>
-<rect x="1" y="1" width="958" height="99" rx="18" fill="#0e0e10" stroke="#2c2c30"/>
-<text x="32" y="39" font-family="Consolas, monospace" font-size="15" font-weight="400" text-anchor="start" fill="#b9a3ff">MERGED  /  NOUMAN-IO · CRAWLER  #3</text><text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#f7f7f8">Added CSV export with an SEO score for each crawled page.</text><path d="M907 56l13 -13m-12 0h12v12" fill="none" stroke="#b9a3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
