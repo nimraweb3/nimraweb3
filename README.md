@@ -1,16 +1,22 @@
-<p align="center">
-  <a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full Stack &amp; Web3 Developer based in Gujranwala, Pakistan. Visit Nimra.exe." /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/social-portfolio.svg" height="36" alt="nimra-exe.vercel.app" /></a>&nbsp;<a href="https://www.linkedin.com/in/nimra-imran-662820391/"><img src="./assets/profile/social-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;<a href="https://x.com/NimraWeb3"><img src="./assets/profile/social-x.svg" height="36" alt="NimraWeb3" /></a>&nbsp;<a href="https://medium.com/@nimratechie"><img src="./assets/profile/social-medium.svg" height="36" alt="Medium" /></a>&nbsp;<a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
+<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full Stack &amp; Web3 Developer based in Gujranwala, Pakistan. Visit Nimra.exe." /></a>
+
+<br />
+
+<p>
+  <a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/social-portfolio.svg" height="36" alt="nimra-exe.vercel.app" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/nimra-imran-662820391/"><img src="./assets/profile/social-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/NimraWeb3"><img src="./assets/profile/social-x.svg" height="36" alt="NimraWeb3" /></a>&nbsp;
+  <a href="https://medium.com/@nimratechie"><img src="./assets/profile/social-medium.svg" height="36" alt="Medium" /></a>&nbsp;
+  <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
 <br />
 
-<p align="center">
-  <img src="./assets/profile/about.svg" width="100%" alt="About Nimra — BS Software Engineering 2026–2030. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
-</p>
+<img src="./assets/profile/about.svg" width="100%" alt="About Nimra — BS Software Engineering 2026–2030. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+
+</div>
 
 <br />
 
