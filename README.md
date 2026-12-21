@@ -2,7 +2,7 @@
 
 I’m a software engineering student building Web3 apps and trading tools. My trading journal started with a question my profit and loss chart couldn’t answer — **which mistakes do I keep repeating?**
 
-[LinkedIn](https://www.linkedin.com/in/nimra-imran-662820391/) · [Writing on Medium](https://medium.com/@nimratechie) · [Email](mailto:nimra.web3@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nimra-imran-662820391/) · [Writing on Medium](https://medium.com/@nimraweb3) · [Email](mailto:nimra.web3@gmail.com)
 
 ## Selected work
 
