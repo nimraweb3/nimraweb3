@@ -65,13 +65,3 @@
 </p>
 
 </details>
-
-<details>
-<summary>Personal links</summary>
-
-<p align="center">
-  <a href="https://nimra-exe.vercel.app/#workspace"><img src="./assets/profile/desk.svg" width="35%" alt="Explore Nimra.exe workspace" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/contact.svg" width="29.8%" alt="Email Nimra Imran" /></a>
-</p>
-
-
-</details>
