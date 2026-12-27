@@ -11,7 +11,7 @@
   <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
-<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I never want someone to click a button and wonder, “Did that work?” From form submissions to wallet transactions, I make it clear what happened and what to do next. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I work on real-time web apps, developer tools and open-source software. I enjoy figuring out how to keep data in sync across browsers, servers and smart contracts. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
 
 </div>
 
