@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer specializing in MERN and Solidity, based in Gujranwala, Pakistan. Open to work · Developer roles and internships Visit Nimra.exe." /></a>
+<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer specializing in MERN and Solidity, based in Gujranwala, Pakistan. Open to developer roles and internships. Visit Nimra.exe." /></a>
 
 <br />
 
@@ -11,7 +11,7 @@
   <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
-<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I start with what people are trying to do and look for ways to make it simpler. My work spans React interfaces, Node.js APIs, wallet integrations and Solidity smart contracts. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I never want someone to click a button and wonder, “Did that work?” From form submissions to wallet transactions, I make it clear what happened and what to do next. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
 
 </div>
 
