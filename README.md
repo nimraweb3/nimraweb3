@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full Stack &amp; Web3 Developer based in Gujranwala, Pakistan. Visit Nimra.exe." /></a>
+<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer based in Gujranwala, Pakistan. Visit Nimra.exe." /></a>
 
 <br />
 
@@ -11,7 +11,7 @@
   <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
-<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — ChainMate validates moves and tracks time on the server. A Solidity contract holds test tokens in the optional arena. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
 
 </div>
 
@@ -29,7 +29,7 @@
   <a href="https://open-source-contribution-finder.vercel.app/"><img src="./assets/profile/project-finder.svg" width="100%" alt="Contribution Finder — search issues and track open-source work" /></a>
 </p>
 
-**Open source** · I added [CSV export to Crawler](https://github.com/nouman-io/Crawler/pull/3) so users can sort pages by SEO score.
+**Open source** · [Crawler · PR #3](https://github.com/nouman-io/Crawler/pull/3) added per-page SEO scores to CSV exports so users can prioritize fixes.
 
 <details>
 <summary><strong>8 more projects</strong></summary>
