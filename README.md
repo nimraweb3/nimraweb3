@@ -18,11 +18,15 @@
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/nimraweb3/ChainMate"><img src="./assets/profile/work-chainmate.svg" width="100%" alt="ChainMate — multiplayer chess with optional testnet escrow. React, Socket.IO, PostgreSQL, Solidity and Foundry." /></a>
+  <a href="https://github.com/nimraweb3/ChainMate"><img src="./assets/profile/project-chainmate.svg" width="100%" alt="ChainMate — multiplayer chess with optional testnet escrow. React, Socket.IO, PostgreSQL, Solidity and Foundry." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nimraweb3/walletLens-mcp"><img src="./assets/profile/work-walletlens.svg" width="48.5%" alt="WalletLens MCP — read-only Ethereum and Solana wallet tools" /></a>&nbsp;&nbsp;<a href="https://open-source-contribution-finder.vercel.app/"><img src="./assets/profile/work-finder.svg" width="48.5%" alt="Contribution Finder — search issues and track open-source work" /></a>
+  <a href="https://github.com/nimraweb3/walletLens-mcp"><img src="./assets/profile/project-walletlens.svg" width="100%" alt="WalletLens MCP — read-only Ethereum and Solana wallet tools" /></a>
+</p>
+
+<p align="center">
+  <a href="https://open-source-contribution-finder.vercel.app/"><img src="./assets/profile/project-finder.svg" width="100%" alt="Contribution Finder — search issues and track open-source work" /></a>
 </p>
 
 **Open source** · I added [CSV export to Crawler](https://github.com/nouman-io/Crawler/pull/3) so users can sort pages by SEO score.
