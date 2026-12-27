@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer based in Gujranwala, Pakistan. Visit Nimra.exe." /></a>
+<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer specializing in MERN and Solidity, based in Gujranwala, Pakistan. Open to internships and junior developer roles. Visit Nimra.exe." /></a>
 
 <br />
 
@@ -11,7 +11,7 @@
   <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
-<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — ChainMate validates moves and tracks time on the server. A Solidity contract holds test tokens in the optional arena. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I develop web apps with React, design APIs with Node.js and store data in MongoDB. My Web3 work includes wallet integrations and Solidity smart contracts tested with Foundry. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
 
 </div>
 
