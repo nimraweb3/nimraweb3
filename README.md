@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer specializing in MERN and Solidity, based in Gujranwala, Pakistan. Open to internships and junior developer roles. Visit Nimra.exe." /></a>
+<a href="https://nimra-exe.vercel.app/"><img src="./assets/profile/hero.svg" width="100%" alt="Nimra Imran. Full-Stack &amp; Web3 Developer specializing in MERN and Solidity, based in Gujranwala, Pakistan. Open to work · Developer roles and internships Visit Nimra.exe." /></a>
 
 <br />
 
