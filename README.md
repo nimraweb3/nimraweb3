@@ -11,7 +11,7 @@
   <a href="mailto:nimra.web3@gmail.com"><img src="./assets/profile/social-email.svg" height="36" alt="Email" /></a>
 </p>
 
-<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I solve problems by turning repetitive tasks into simple tools. With Contribution Finder, developers can search, save and track GitHub issues without juggling browser tabs. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
+<img src="./assets/profile/about-me.svg" width="100%" alt="About Nimra — I start with what people are trying to do and look for ways to make it simpler. My work spans React interfaces, Node.js APIs, wallet integrations and Solidity smart contracts. TypeScript, React, Next.js, Node.js, Solidity, Ethereum, PostgreSQL, Docker and Python." />
 
 </div>
 
